@@ -1,0 +1,36 @@
+<div class="limites-container">
+    <header class="header-title">
+        <h2>GG Bank</h2>
+        <h1 class="title-center">Limites de Crédito</h1>
+        <a class="btn-voltar" routerLink="/">
+            voltar
+        </a>
+    </header>
+    
+<div class="app-container">
+    <p class="subtitulo">Consulte seus limites atuais.</p>
+
+    <div class="cartao">
+        <h2>Cheque Especial</h2>
+        <p class="valor-disp"><strong>DISPONÍVEL:</strong> R$ {{ disponivel | number:'1.2-2' }}</p>
+            <ul class="valores">
+                <li class="limitUsado">R$ {{ emUso | number:'1.2-2' }} (em uso)</li>
+                <li class="limitAtual">R$ {{ limiteAtual | number:'1.2-2' }} (Limite Atual)</li>
+            </ul>
+            <div class="progress-container">
+                <div class="progress-bar" [style.width.%]="0"></div>
+            </div>
+            
+
+       <div class="area-btn">     
+        <a class="link" routerLink="/menu-cheque">Gerenciar</a>
+        </div>
+    </div>
+
+    <div class="alerta">
+        <span class="icone">⚠️</span>
+        Se você tem limite unificado de cartão de crédito, acesse o menu Cartões e toque em Limite do Cartão.
+    </div>
+</div>
+
+</div>

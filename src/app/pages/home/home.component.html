@@ -1,0 +1,50 @@
+<div class="app-container">
+  <header class="header-title">
+    <h2>GG Bank</h2>
+  </header>
+
+
+<div class="app-container">
+  <header class="header">
+    <h2>Olá, Demonstração</h2>
+    <p>Meu saldo disponível: R$ ****</p>
+    <div class="quick-actions">
+      <button class="quick-actions-btn">Ver extrato</button>
+      <button class="quick-actions-btn">Fale com a BIA</button>
+    </div>
+  </header>
+
+  <section class="services-grid">
+    <div class="service-item" *ngFor="let service of services">
+      <img [src]="service.icon" alt="{{ service.name }}" />
+      <span>{{ service.name }}</span>
+    </div>
+  </section>
+
+  <footer class="footer">
+      <ul class="primeiro">
+        <li class="more-services">
+          <a class="link" routerLink="/transferencias">Transferências</a>
+        </li>
+        <li class="more-services">
+          <a class="link" routerLink="/pix">Pix</a>
+        </li>
+        <li class="more-services">
+          <a class="link" routerLink="/pagamentos" >Pagamentos</a>
+        </li>
+        <li class="more-services">
+          <a class="link" routerLink="/cartoes" >Cartões</a>
+        </li>
+        <li class="more-services">
+          <a class="link" routerLink="/limites-de-credito" >Limites de Crédito</a>
+        </li>
+        <li class="more-services">
+          <a class="link" routerLink="/outros-servicos" >Outros Serviços</a>
+        </li>
+      </ul>
+  </footer>
+  </div>
+</div>
+
+
+    

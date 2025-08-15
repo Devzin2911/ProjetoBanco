@@ -1,0 +1,126 @@
+.limites-container {
+    background-color: #f5f5f5;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.btn-voltar {
+    display: flex;
+    color: #FFF;
+    text-decoration: none;
+}
+
+
+
+.header-title {
+    background-color: hsl(216, 44%, 27%);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: right;
+    position: relative;
+}
+
+.title-center {
+    text-align: center;
+    display: block;
+}
+
+
+.container {
+    padding: 20px;
+    
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.valor-disp {
+    font-size: 9pt;
+}
+
+.link {
+   
+    color: #007bff;
+}
+
+.area-btn {
+    width: 12px;
+    text-align: right;
+}
+
+.cartao {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: rgba(0, 0, 0, 0.7);
+    border: 1px solid #000;
+    height: 155px;
+}
+
+.limitUsado {
+    font-size: 8pt;
+    float: left;
+}
+
+.limitAtual {
+    font-size: 8pt;
+    float: right;
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #e0e0e089;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 8px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #108ae7;
+    transition: width 0.3s ease;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    padding-bottom: 20px;
+}
+
+.cartao h2 {
+    margin-top: 0;
+}
+
+.cartao button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    
+}
+
+.alerta {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    border-left: 5px solid #ffeeba;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.alerta .icone {
+    margin-right: 10px;
+}

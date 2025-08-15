@@ -1,0 +1,39 @@
+.app-container {
+    background-color: #f5f5f5;
+    padding: 15px;
+    font-family: Arial,
+        Helvetica,
+        sans-serif;
+}
+
+.btn-voltar {
+    display: flex;
+    color: #FFF;
+    text-decoration: none;
+}
+
+
+.header-title {
+    background-color: hsl(216, 44%, 27%);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: right;
+    position: relative;
+}
+
+.title-center {
+    text-align: center;
+    display: block;
+}
+
+
+.alerta {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 10px;
+    border-left: 5px solid #ffeeba;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}

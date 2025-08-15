@@ -1,0 +1,43 @@
+<div class="app-container">
+    <header class="header-title">
+        <h2>GG Bank</h2>
+        <h1 class="title-center">Cheque Especial</h1>
+        <a class="btn-voltar" routerLink="/limites-de-credito">
+            voltar
+        </a>
+    </header>
+
+
+    <h2>Informações sobre seu cheque especial</h2>
+
+    <div class="cartao">
+        <p class="valor-disp"><strong>Limite:</strong> R$ {{ disponivel | number:'1.2-2' }}</p>
+        <hr>
+        <br/>
+        <ul class="valores">
+            <li class="limitUsado">R$ {{ emUso | number:'1.2-2' }} (em uso)</li>
+            <li class="limitAtual">R$ {{ limiteAtual | number:'1.2-2' }} (Limite Atual)</li>
+        </ul>
+        <div class="progress-container">
+            <div class="progress-bar" [style.width.%]="0"> </div>
+        </div>
+
+        <div class="area-btn">
+            <a class="link" routerLink="/valores-a-pagar">Valores a pagar</a>
+        </div>
+    </div>
+
+
+    <div class="app-container">
+        <h2>Gerencie seu Cheque Especial</h2>
+        <div class="container-botoes"> 
+            <div *ngFor="let botao of botoes">
+                <button (click)="navegar(botao.rota)" class="botao-estilizado">
+                    {{ botao.texto }}
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</div>

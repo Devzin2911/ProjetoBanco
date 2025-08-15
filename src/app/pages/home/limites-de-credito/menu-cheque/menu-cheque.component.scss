@@ -1,0 +1,138 @@
+.app-container {
+    background-color: #f5f5f5;
+    padding: 15px;
+    font-family: Arial,
+    Helvetica,
+    sans-serif;
+}
+
+.btn-voltar {
+    display: flex;
+    color: #FFF;
+    text-decoration: none;
+}
+
+.header-title {
+    background-color: hsl(216, 44%, 27%);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: right;
+    position: relative;
+}
+
+
+.title-center {
+    text-align: center;
+    display: block;
+}
+
+.link {
+
+    color: #007bff;
+}
+
+.area-btn {
+    padding-top: 37px;
+    font-size: 9pt;
+    text-align: left;
+}
+
+.valor-disp {
+    font-size: 9pt;
+}
+
+.cartao {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px;
+    box-shadow: rgba(0, 0, 0, 0.7);
+    border: 1px solid #000;
+    height: 155px;
+}
+
+.limitUsado {
+    font-size: 8pt;
+    float: left;
+}
+
+.limitAtual {
+    font-size: 8pt;
+    float: right;
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #e0e0e089;
+    border-radius: 5px;
+    overflow: hidden;
+    height: 8px;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #108ae7;
+    transition: width 0.3s ease;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    padding-bottom: 20px;
+}
+
+.cartao h2 {
+    margin-top: 0;
+}
+
+.container-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    /* Espaçamento entre os botões */
+}
+
+.container-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.botao-estilizado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 140px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+    text-align: center;
+    padding: 12px;
+}
+
+.botao-estilizado:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.botao-estilizado .icone {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.botao-estilizado .texto {
+    word-wrap: break-word;
+}

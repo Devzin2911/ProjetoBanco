@@ -1,0 +1,54 @@
+.app-container {
+    font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f5f5f5;
+        border-radius: 8px;
+}
+
+
+.btn-voltar {
+    display: flex;
+    color: #FFF;
+    text-decoration: none;
+}
+
+.header-title {
+    background-color: hsl(216, 44%, 27%);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: right;
+    position: relative;
+}
+
+.title-center {
+    text-align: center;
+    display: block;
+}
+
+.mais-opcoes,
+.mais-servicos {
+    margin-top: 20px;
+}
+
+.opcoes-grid,
+.servicos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    color: #fff;
+    background-color: hsl(216, 33%, 20%);
+}

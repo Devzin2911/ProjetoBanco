@@ -1,0 +1,41 @@
+<div class="app-container">
+    <header class="header-title">
+        <h2>GG Bank</h2>
+        <h1 class="title-center">Ajustar Limite</h1>
+    </header>
+
+    <div class="container">
+        <h2>Ajustar limite do cheque especial</h2>
+        <p>Aumente ou diminua seu limite atual como precisar, você pode ajustar uma vez ao dia.</p>
+
+        <div class="info">
+            <p><strong>Limite atual:</strong> R$ {{ limiteAtual | number:'1.2-2' }}</p>
+            <p><strong>Limite em uso:</strong> R$ {{ emUso | number:'1.2-2' }}</p>
+        </div>
+
+        <form >
+            <input type="text" id="novoLimite" formControlName="novoLimite" placeholder="Digite um novo valor" />
+            
+        </form>
+    
+
+        <div class="container">
+            <div >
+                <button class="botoes">Continuar</button>
+            </div>
+            <div>
+                <ul>
+                    <li class="botoes-voltar" disabled>
+                        <a routerLink="/menu-cheque">voltar</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- *ngIf="form.controls.novoLimite.invalid && form.controls.novoLimite.touched" 
+[formGroup]="form" [disabled]="form.invalid"
+-->
